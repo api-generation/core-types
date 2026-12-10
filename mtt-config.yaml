@@ -1,7 +1,6 @@
-modelFilePath: "api-generation/core-types/core-types.xml"
+modelFile: "core-types.xml"
 modelConfig:
-  packageNames:
-    typesPackage: "Core Types"
+  typesPackage: "Core Types"
 loader:
   loaderURL: "http://localhost:7010"
   configFilePath: "api-generation/common-config/config/loaders/ea-xmi/config.yaml"
@@ -9,6 +8,6 @@ generators:
   mk-docs:
     generatorURL: "http://localhost:9020"
     configFilePath: "api-generation/common-config/config/generators/mkdoc/config.yaml"
-  screening:
+  json-schema:
     generatorURL: "http://localhost:9035"
     configFilePath: "api-generation/common-config/config/generators/reversed/config.yaml"
