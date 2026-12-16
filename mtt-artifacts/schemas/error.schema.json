@@ -1,0 +1,35 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "https://apigeneration.tech/api-generation/core-types/schemas/schemas/error.schema.json",
+    "copyright": "Copyright © 2026 API Generation Ltd",
+    "type": "object",
+    "properties": {
+        "detail": {
+            "description": "A reference to the String schema",
+            "$ref": "primitives/string.schema.json"
+        },
+        "type": {
+            "description": "A reference to the String schema",
+            "$ref": "primitives/string.schema.json"
+        },
+        "title": {
+            "description": "A reference to the String schema",
+            "$ref": "primitives/string.schema.json"
+        },
+        "status": {
+            "description": "A reference to the Integer schema",
+            "$ref": "primitives/integer.schema.json"
+        },
+        "instance": {
+            "description": "A reference to the String schema",
+            "$ref": "primitives/string.schema.json"
+        }
+    },
+    "required": [
+        "detail",
+        "type",
+        "title",
+        "status",
+        "instance"
+    ]
+}

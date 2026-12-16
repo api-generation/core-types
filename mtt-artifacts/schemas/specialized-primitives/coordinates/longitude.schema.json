@@ -1,0 +1,7 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "https://apigeneration.tech/api-generation/core-types/schemas/schemas/specialized-primitives/coordinates/longitude.schema.json",
+    "copyright": "Copyright © 2026 API Generation Ltd",
+    "type": "object",
+    "properties": {}
+}
